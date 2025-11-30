@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARHABA - Orzular yo‘lida birinchi qadam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar glass-panel">
+            <div class="logo">MARHABA</div>
+            <div class="nav-links">
+                <a href="#problem" data-i18n="nav_problem">Muammo & Yechim</a>
+                <a href="#team" data-i18n="nav_team">Jamoa</a>
+                <a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a>
+                <a href="#calculator" data-i18n="nav_calc">Kalkulyator</a>
+            </div>
+            <button id="lang-toggle" class="btn-primary">EN</button>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title" data-text="MARHABA">MARHABA</h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">Orzular yo‘lida birinchi qadam</p>
+                <p class="hero-desc" data-i18n="hero_desc">Ayollar uchun biznes va ta’lim kreditlari bo‘yicha yagona intellektual platforma.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary glow-effect" data-i18n="btn_start">Boshlash</button>
+                    <button class="btn-secondary" data-i18n="btn_learn">Batafsil</button>
+                </div>
+            </div>
+            <div class="hero-visual 3d-container">
+                <div class="floating-card card-hero-1">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span data-i18n="hero_card_1">AI Analitika</span>
+                </div>
+                <div class="floating-card card-hero-2">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span data-i18n="hero_card_2">Ta'lim Krediti</span>
+                </div>
+                <div class="floating-card card-hero-3">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span data-i18n="hero_card_3">Biznes Krediti</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Problem & Solution -->
+        <section id="problem" class="section-container">
+            <div class="section-header">
+                <h2 data-i18n="problem_title">Muammo va Yechim</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="card-3d problem-card">
+                    <div class="card-content">
+                        <div class="icon-box error"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3 data-i18n="problem_card_title">Muammo</h3>
+                        <p data-i18n="problem_card_desc">Ayollar uchun kredit ma'lumotlarining tarqoqligi va moliyaviy savodxonlik yetishmasligi.</p>
+                        <div class="chart-placeholder error-chart">
+                            <div class="bar" style="height: 40%"></div>
+                            <div class="bar" style="height: 30%"></div>
+                            <div class="bar" style="height: 20%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-3d solution-card">
+                    <div class="card-content">
+                        <div class="icon-box success"><i class="fa-solid fa-check-circle"></i></div>
+                        <h3 data-i18n="solution_card_title">Yechim</h3>
+                        <p data-i18n="solution_card_desc">Yagona AI platforma, shaxsiy yordamchi va moliyaviy rejalashtirish vositalari.</p>
+                        <div class="chart-placeholder success-chart">
+                            <div class="bar" style="height: 60%"></div>
+                            <div class="bar" style="height: 80%"></div>
+                            <div class="bar" style="height: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="section-container">
+            <div class="section-header">
+                <h2 data-i18n="team_title">Bizning Jamoa</h2>
+            </div>
+            <div class="team-grid">
+                <!-- Sabina Isma -->
+                <div class="card-3d team-card">
+                    <div class="profile-img gradient-1">SI</div>
+                    <h3>Sabina Isma</h3>
+                    <p class="role">Product & AI Expert</p>
+                    <div class="skills">
+                        <span>Product Mgmt</span>
+                        <span>AI Strategy</span>
+                    </div>
+                    <a href="https://www.linkedin.com/in/sabina-ismatillaeva-523431128" target="_blank" class="linkedin-btn">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+                <!-- Mia Odina -->
+                <div class="card-3d team-card">
+                    <div class="profile-img gradient-2">MO</div>
+                    <h3>Mia Odina</h3>
+                    <p class="role">Finance & Analytics Expert</p>
+                    <div class="skills">
+                        <span>Financial Modeling</span>
+                        <span>Data Analysis</span>
+                    </div>
+                    <a href="https://www.linkedin.com/in/mia-odinaxon-anvarova-94361b219" target="_blank" class="linkedin-btn">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+                <!-- Zebo Toir -->
+                <div class="card-3d team-card">
+                    <div class="profile-img gradient-3">ZT</div>
+                    <h3>Zebo Toir</h3>
+                    <p class="role">Graphic & UX Designer</p>
+                    <div class="skills">
+                        <span>UI/UX</span>
+                        <span>Brand Identity</span>
+                    </div>
+                    <a href="https://www.linkedin.com/in/zebotayeer" target="_blank" class="linkedin-btn">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us / AI Pipeline -->
+        <section class="section-container">
+            <div class="section-header">
+                <h2 data-i18n="why_us_title">Nega Biz?</h2>
+            </div>
+            <div class="card-3d pipeline-panel">
+                <div class="pipeline-flow">
+                    <div class="pipeline-node"><i class="fa-solid fa-database"></i> <span>Data</span></div>
+                    <div class="pipeline-arrow">→</div>
+                    <div class="pipeline-node center-node"><i class="fa-solid fa-brain"></i> <span>AI Engine</span></div>
+                    <div class="pipeline-arrow">→</div>
+                    <div class="pipeline-node"><i class="fa-solid fa-mobile-screen"></i> <span>User App</span></div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-tag">ChatGPT</span>
+                    <span class="tech-tag">Claude</span>
+                    <span class="tech-tag">Gemini</span>
+                    <span class="tech-tag">Vertex AI</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmap -->
+        <section id="roadmap" class="section-container">
+            <div class="section-header">
+                <h2 data-i18n="roadmap_title">Rivojlanish Rejasi</h2>
+            </div>
+            <div class="roadmap-timeline">
+                <div class="timeline-item card-3d">
+                    <div class="date">2025 Sep-Nov</div>
+                    <div class="content">
+                        <h4>Research & Data</h4>
+                        <p>Idea validation, Market analysis</p>
+                    </div>
+                </div>
+                <div class="timeline-item card-3d">
+                    <div class="date">2025 Dec - 2026 Jan</div>
+                    <div class="content">
+                        <h4>Prototyping</h4>
+                        <p>UI/UX Design, Core Logic</p>
+                    </div>
+                </div>
+                <div class="timeline-item card-3d active">
+                    <div class="date">2026 Feb-Mar</div>
+                    <div class="content">
+                        <h4>MVP Launch</h4>
+                        <p>Beta testing, Initial user base</p>
+                    </div>
+                </div>
+                <div class="timeline-item card-3d">
+                    <div class="date">2026 Apr</div>
+                    <div class="content">
+                        <h4>Full Launch</h4>
+                        <p>Marketing, Scaling</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calculator & Tools -->
+        <section id="calculator" class="section-container">
+            <div class="section-header">
+                <h2 data-i18n="tools_title">Moliyaviy Vositalar</h2>
+            </div>
+            <div class="tools-grid">
+                <!-- Calculator -->
+                <div class="card-3d calculator-panel">
+                    <h3 data-i18n="calc_title">Kapital Budgeting Kalkulyatori</h3>
+                    <div class="calc-inputs">
+                        <div class="input-group">
+                            <label data-i18n="calc_invest">Investitsiya ($)</label>
+                            <input type="number" id="invest" value="10000">
+                        </div>
+                        <div class="input-group">
+                            <label data-i18n="calc_rate">Yillik Foiz (%)</label>
+                            <input type="number" id="rate" value="12">
+                        </div>
+                        <div class="input-group">
+                            <label data-i18n="calc_years">Muddat (yil)</label>
+                            <input type="number" id="years" value="3">
+                        </div>
+                    </div>
+                    <div class="calc-results">
+                        <div class="result-item">
+                            <span>NPV:</span>
+                            <span id="npv-val" class="highlight">$2,400</span>
+                        </div>
+                        <div class="result-item">
+                            <span>IRR:</span>
+                            <span id="irr-val" class="highlight">15%</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary full-width" onclick="calculateLoan()" data-i18n="calc_btn">Hisoblash</button>
+                </div>
+
+                <!-- Credit Filters -->
+                <div class="card-3d filter-panel">
+                    <h3 data-i18n="filter_title">Kreditlar</h3>
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" onclick="filterCredits('business')">Business</button>
+                        <button class="filter-btn" onclick="filterCredits('education')">Education</button>
+                    </div>
+                    <div class="credit-list" id="credit-list">
+                        <!-- Populated by JS -->
+                        <div class="credit-item">
+                            <h4>Ayollar Tadbirkorligi</h4>
+                            <p>Max: $50,000 | 14%</p>
+                        </div>
+                        <div class="credit-item">
+                            <h4>Start-up Grant</h4>
+                            <p>Max: $10,000 | 0%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Chat Widget -->
+        <div class="chat-widget">
+            <div class="chat-toggle" onclick="toggleChat()">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+            <div class="chat-window hidden" id="chat-window">
+                <div class="chat-header">
+                    <span>AI Assistant</span>
+                    <button onclick="toggleChat()">×</button>
+                </div>
+                <div class="chat-body" id="chat-body">
+                    <div class="message bot">
+                        <p data-i18n="chat_welcome">Salom! Ayollar uchun kreditlar bo‘yicha qanday yordam bera olaman?</p>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" placeholder="..." id="chat-input-field">
+                    <button onclick="sendMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 MARHABA. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
